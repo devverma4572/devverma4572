@@ -24,7 +24,7 @@
 
 ###
 
-<h1 align="center">Hey there 👋, I am Dev Kumar</h1>
+<h1 align="center">Hey there 🖕, I am Delulu Kumar</h1>
 
 ###
 
@@ -32,23 +32,37 @@
 
 ###
 
-<p align="left">👋 I'm Dev Kumar<br><br>💻 Computer Science Student  <br>🚀 Passionate about Web Development, Game Development, Algorithms and CyberSecurity<br>🌱 Currently learning  Advanced Algorithms and Game Development <br>🎯 Interested in building impactful tech solutions</p>
+<p align="left">
+🖕 Main Delulu Kumar hoon — naam toh 'Dev' rakh liya, par coding mein abhi bhi poora noobda aur jhantu hoon.<br><br>
+💻 Computer Science Student (lakhon ki fees phoonk kar bas Ctrl+C, Ctrl+V aur ChatGPT ke bharose kat rahi hai zindagi)<br>
+🚀 Passionate about Web Dev, Game Dev, Algorithms, aur Cybersecurity (asliyat mein: saste template chaapta hoon, Unity mein tatti games banata hoon, LeetCode ke Easy sawalon mein phatt ke haath mein aa jaati hai, aur khud hi phishing links pe click kar deta hoon)<br>
+🌱 Currently learning Advanced Algorithms aur Game Development (placement ke liye jugaad dhoond raha hoon, kyunki zindagi ke L lage pade hain)<br>
+🎯 Interested in building impactful tech solutions (badi-badi baatein aur vada pav khaate hain — end mein bas apna hi localhost crash karke so jaata hoon)
+</p>
+
 
 ###
 
-<h3 align="left">## 🚀  Featured Projects</h3>
+<h3 align="left">## 🚀 Featured Projects (Aukaat ke bahar wale kaam)</h3>
 
 ###
 
-<p align="left">🔹 Splitwise-Lite <br>Expense Tracking application helps to split expenses in groups <br><br>🔹 Queue Management System<br>A mobile application with a web dashboard to track and monitor real-time patient queues for preventing overcrowding at Hospitals.<br><br>🔹 Horror-Game  <br>First person 3d horror game built using Unity 3D and C#</p>
+<p align="left">
+🔹 <b>Splitwise-Lite</b> <br>
+Khud ke paas chai ke paise nahi hain, par doston ke 10-10 rupaye ka hisaab rakhne ke liye ch***ya app banaya hai.<br><br>
+🔹 <b>Queue Management System</b><br>
+Hospital ki line kam karne ke liye app banaya hai, jabki khud ka code dekh ke banda seedha ICU mein admit ho jaye.<br><br>
+🔹 <b>Horror-Game</b> <br>
+Unity 3D aur C# mein banaya hua 3D horror game — iske bhoot se zyada darawna toh iska spaghetti code aur FPS drop hai.
+</p>
 <br>
 
-<h2> My Gaming Portfolio: </h2> https://github.com/devverma4572/devkumar-gaming-portfolio
+<h2> Mera Gaming Portfolio (Zero Stars ke saath): </h2> https://github.com/devverma4572/devkumar-gaming-portfolio
 <br><br>
 
 ###
 
-<h3 align="left">🛠 Language and tools</h3>
+<h3 align="left">🛠 Language and tools (Jinka sirf naam suna hai)</h3>
 
 ###
 
@@ -85,14 +99,21 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ai" height="40" alt="adobeillustrator logo"  />
 </div>
+<p align="left"><i>(Itne saare logo lagaye hain jaise NASA ka server akela chala raha ho, par aata ghanta kuch nahi hai — sab mein bas "Hello World" print kiya hai)</i></p>
 
 ###
 
-<h3 align="left">## 🎨  Creative Interests</h3>
+<h3 align="left">## 🎨 Creative Interests (Berozgari ke shauk)</h3>
 
 ###
 
-<p align="left">- 🎮 Game Design<br>- 🎬 Film Production<br>- 📹 Video Editing<br>- ✨ Animation<br><br>Projects are uploaded on YouTube :</p>
+<p align="left">
+- 🎮 Game Design (Unity mein tatti graphics wale dabbe hilaana)<br>
+- 🎬 Film Production (Bina budget ke Christopher Nolan banna)<br>
+- 📹 Video Editing (2 minute ki video pe 4 ghante transitions lagana)<br>
+- ✨ Animation (Blender mein default cube delete karke khud ko artist samajhna)<br><br>
+<b>Ye saari bakchodi YouTube par upload hoti hai (jahan views ke naam par sirf mummy-papa aur 2 dost hain):</b>
+</p>
 
 ###
 
@@ -104,14 +125,12 @@
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
-
-###
+<h3 align="left">🔥 My Stats (Jinko dekh ke recruiter bhi gaali de):</h3>
 
 ###
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=devverma4572&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
+<p align="center"><i>(Aag toh aise lagayi hai heading mein jaise roz commit karta ho, par asliyat mein bas README.md edit karke streak bachayi hai)</i></p>
 
-###
