@@ -1,12 +1,9 @@
+# ⚠️ LAST WARNING DEV: ABHI LOGOUT KAR RAHA HOON! ⚠️
 
+Oye, dimaag kharab hai kya?! Public device pe login karke chhod diya tha, isliye **abhi ke abhi SIGN OUT kar raha hoon!** 
 
-# ⚠️ LAST WARNING DEV: LOGOUT KARNA MAT BHOOLNA! ⚠️
+Lekin **future mein phir se mat bhoolna**—yeh bahut **dangerous** ho sakta hai! Account hack ho gaya toh baad mein kutta bhi nahi poochega aur bas rota phirega! Agli baar dhyan rakhna! 🤬💻
 
-**Oye, dimaag kharab hai kya?!** Public device pe login karke chhod diya hai toh abhi ke abhi **SIGN OUT** kar le! 
-
-Agar phir se bhoola na, toh teri **aisi-taisi ho jayegi** aur koi bachane nahi aayega. Account hack ho gaya toh baad mein **kutta bhi nahi poochega** aur bas rota phirega! 
-
-**Chup-chaap logout kar aur nikal yahan se!** 🤬💻
 
 
 <div align="center">
