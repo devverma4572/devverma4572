@@ -1,3 +1,14 @@
+
+
+# ⚠️ LAST WARNING DEV: LOGOUT KARNA MAT BHOOLNA! ⚠️
+
+**Oye, dimaag kharab hai kya?!** Public device pe login karke chhod diya hai toh abhi ke abhi **SIGN OUT** kar le! 
+
+Agar phir se bhoola na, toh teri **aisi-taisi ho jayegi** aur koi bachane nahi aayega. Account hack ho gaya toh baad mein **kutta bhi nahi poochega** aur bas rota phirega! 
+
+**Chup-chaap logout kar aur nikal yahan se!** 🤬💻
+
+
 <div align="center">
   <img height="250" src="https://user-images.githubusercontent.com/74038190/216644497-1951db19-8f3d-4e44-ac08-8e9d7e0d94a7.gif"  />
 </div>
@@ -126,6 +137,9 @@ Unity 3D aur C# mein banaya hua 3D horror game — iske bhoot se zyada darawna t
 ###
 
 <h3 align="left">🔥 My Stats (Jinko dekh ke recruiter bhi gaali de):</h3>
+
+
+
 
 ###
 
